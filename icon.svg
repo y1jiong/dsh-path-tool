@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Terminal PATH tool">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6D7CFF"/>
+      <stop offset="1" stop-color="#3B34C9"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#bg)"/>
+  <!-- 终端窗口 -->
+  <rect x="19" y="27" width="90" height="74" rx="14" fill="none" stroke="#FFFFFF" stroke-width="5"/>
+  <!-- 标题栏分隔与两颗按钮 -->
+  <path d="M19 45 h90" stroke="#FFFFFF" stroke-width="4" opacity="0.7"/>
+  <circle cx="31" cy="36" r="3.2" fill="#FFFFFF"/>
+  <circle cx="42" cy="36" r="3.2" fill="#FFFFFF"/>
+  <!-- 提示符：> -->
+  <path d="M37 60 l11 11 -11 11" fill="none" stroke="#FFFFFF" stroke-width="5.5"
+        stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- PATH：一条指向右侧的路径线 -->
+  <path d="M59 71 h27" stroke="#FFFFFF" stroke-width="5.5" stroke-linecap="round"/>
+  <path d="M80 64 l8 7 -8 7" fill="none" stroke="#FFFFFF" stroke-width="5.5"
+        stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,19 @@
+# 依赖与构建产物
+node_modules/
+dist/
+*.tgz
+
+# 运行期数据：插件把偏好写在 $DSH_HOME/dsh-path-tool/prefs.json，
+# 若有人把 DSH_HOME 指到仓库目录，它就会落在这里
+.dsh/
+prefs.json
+
+# 测试夹具
+.dsh-path-tool-test-*
+
+# 编辑器与系统
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.log

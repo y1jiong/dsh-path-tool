@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Terminal PATH Tool",
+    "description": "Inject PATH directories for the model's shell commands, and widen the workspace-write sandbox with extra writable directories."
+  }
+}

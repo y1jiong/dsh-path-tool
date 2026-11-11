@@ -1,0 +1,65 @@
+{
+  "name": "dsh-path-tool",
+  "version": "1.0.0",
+  "private": true,
+  "description": "为 DSH 的 shell 命令注入 PATH 目录，并放宽 workspace-write 沙盒的可写目录（macOS Seatbelt / Linux bwrap / Landlock）；两项均在 Plugins 页提供图形配置界面",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "dsh-plugin",
+    "path",
+    "sandbox",
+    "workspace-write"
+  ],
+  "license": "MIT",
+  "author": "Zhang Yexi <zetako@outlook.com>",
+  "icon": "./icon.svg",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zetako/dsh-path-tool.git"
+  },
+  "homepage": "https://github.com/zetako/dsh-path-tool#readme",
+  "bugs": {
+    "url": "https://github.com/zetako/dsh-path-tool/issues"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=22",
+    "dsh": ">=0.2.1-rc.5 <0.3.0"
+  },
+  "scripts": {
+    "test": "node --test test/"
+  },
+  "exports": {
+    ".": "./index.mjs",
+    "./client": "./client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "index.mjs",
+    "client.js",
+    "cordis.patch.yml",
+    "icon.svg",
+    "lib",
+    "locale",
+    "README.md",
+    "README.en.md",
+    "LICENSE"
+  ],
+  "meta": {
+    "title": "Terminal PATH Tool",
+    "description": "让非默认 PATH 下的命令行工具在模型执行的 shell 命令中可见；同时把 Go 构建缓存等目录加入 workspace-write 的可写集合，避免每条命令都触发审批。"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  }
+}

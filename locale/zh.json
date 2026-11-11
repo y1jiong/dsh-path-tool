@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "终端路径工具",
+    "description": "为模型的 shell 命令注入 PATH 目录，并放宽 workspace-write 沙盒的额外可写目录。"
+  }
+}

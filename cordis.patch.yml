@@ -1,0 +1,8 @@
+# dsh-path-tool bundle patch：只插入插件行。
+#
+# 注意：设置不放在这里的 `config:` 里——本插件自带配置页面（Host 侧
+# `configure({ auto: false })`），偏好由 `$DSH_HOME/dsh-path-tool/prefs.json`
+# 持有，并经由 `GET/PUT /dsh-path-tool/prefs` 读写。写在这里的 config 不会被读取。
+- insert:
+    - id: dsh-path-tool
+      name: dsh-path-tool
