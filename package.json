@@ -16,11 +16,11 @@
   "icon": "./icon.svg",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/zetako/dsh-path-tool.git"
+    "url": "git+https://github.com/y1jiong/dsh-path-tool.git"
   },
-  "homepage": "https://github.com/zetako/dsh-path-tool#readme",
+  "homepage": "https://github.com/y1jiong/dsh-path-tool#readme",
   "bugs": {
-    "url": "https://github.com/zetako/dsh-path-tool/issues"
+    "url": "https://github.com/y1jiong/dsh-path-tool/issues"
   },
   "type": "module",
   "engines": {
